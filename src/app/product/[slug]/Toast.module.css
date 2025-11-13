@@ -1,0 +1,50 @@
+/* components/product/Toast.module.css */
+
+.toastWrapper {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 100;
+  pointer-events: none; /* Let clicks pass through when hidden */
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(20, 20, 20, 0.95); /* Almost black */
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  font-weight: 500;
+  pointer-events: auto;
+  min-width: 250px;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #22c55e; /* Green-500 */
+  color: black;
+}
+
+/* Mobile positioning */
+@media (max-width: 768px) {
+  .toastWrapper {
+    bottom: 20px;
+    right: 20px;
+    left: 20px;
+  }
+  .toast {
+    width: 100%;
+    justify-content: center;
+  }
+}
